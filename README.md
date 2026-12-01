@@ -17,6 +17,11 @@ Polls the CurseForge API for a list of project (mod) IDs on an interval you set 
 (waits for it to finish, then keeps polling). Your bat file is responsible for
 everything else — RCON broadcast via `mcrcon.exe`, server restarts, etc.
 
+`examples/` has a fully commented config (`config.commented.json`) and a sample bat file
+(`modupdateshutdown.bat`) that broadcasts a countdown over RCON. The sample uses
+[mcrcon](https://github.com/Tiiffi/mcrcon), which isn't included: download `mcrcon.exe` and put it next to
+the bat file, then fill in your server address, RCON port and password.
+
 This application was originally made so I could monitor mod updates I have running on 
 my Ark Ascended server cluster but it can be configured to be used for just about anything 
 since it calls a bat file on update found. What you define in the bat file decides it's end
